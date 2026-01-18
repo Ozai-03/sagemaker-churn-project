@@ -10,7 +10,6 @@ import logging
 import os
 import pathlib
 
-import boto3
 import numpy as np
 import pandas as pd
 

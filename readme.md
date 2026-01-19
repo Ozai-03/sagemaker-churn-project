@@ -6,7 +6,7 @@ A production-ready ML pipeline for predicting customer churn using Amazon SageMa
 
 ```
 customer-churn-model/
-├── data/                          # Local sample data (optional)
+├── data/                          # sample data
 ├── pipelines/
 │   └── customerchurn/
 │       ├── preprocess.py         # Data preprocessing script
@@ -14,7 +14,7 @@ customer-churn-model/
 │       ├── generate_config.py    # Configuration generator
 │       └── pipeline.py           # SageMaker Pipeline definition
 ├── notebooks/
-│   ├── Customer_Churn_Modeling.ipynb        # Exploratory analysis notebook
+│   ├── churn-project-prototype.ipynb        # Prototype
 │   └── SageMaker_Pipelines_project.ipynb    # Pipeline execution notebook
 ├── requirements.txt              # Python dependencies
 └── README.md                     # This file
